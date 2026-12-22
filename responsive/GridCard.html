@@ -1,37 +1,489 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Responsive</title>
-    <link rel="stylesheet" href="/css/responsive/GridCard.css">
-</head>
-<body>
-
+    <link rel="stylesheet" href="/css/responsive/GridCard.css" />
+  </head>
+  <body>
     <div class="main">
-        <div class="container">
+      <!-- hero -->
 
-            <div class="card">
-                <div class="box-img">
-                    <img src="https://i.pinimg.com/736x/5a/2c/d2/5a2cd2024d5394c193890ab2acf7e8aa.jpg" alt="">
-                </div>
-                <div class="card-body">
-                    <span class="brand">Apple . Watch</span>
-                    <p class="name">Apple Watch Serie 8</p>
-                    <button class="btn-card">View Detail</button>
-                </div>
+      <!-- <div class="card-scroll">
+        <div class="card">...</div>
+        <div class="card">...</div>
+        <div class="card">...</div>
+        <div class="card">...</div>
+        <div class="card">...</div>
+        <div class="card">...</div>
+        <div class="card">...</div>
+        <div class="card">...</div>
+      </div> -->
+
+      <section class="hero">
+        <!-- Hero Content -->
+        <div class="hero-content">
+          <span class="hero-badge">Flagship Release</span>
+
+          <h1 class="hero-title">
+            iPhone 18 Pro Max
+            <span class="hero-subtitle"
+              >Crafted for Precision. Engineered for Power.</span
+            >
+          </h1>
+
+          <p class="hero-description">
+            Experience next-generation performance, a pro-grade camera system,
+            and an ultra-refined titanium finish built to elevate every detail
+            of your day.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#shop" class="btn-hero-shop">Shop Now</a>
+            <a href="#specs" class="btn-hero-about">Explore Specs</a>
+          </div>
+
+          <div class="hero-info">
+            <div class="info-item">
+              <strong>A20 Pro Chip</strong>
+              <span>Next-Gen Speed</span>
             </div>
-            <div class="card">
-                <div class="box-img">
-                    <img src="https://i.pinimg.com/736x/0c/4a/c6/0c4ac6ea05db57458a5d09ee55be67c9.jpg" alt="">
-                </div>
-                <div class="card-body">
-                    
-                </div>
+            <div class="info-divider"></div>
+            <div class="info-item">
+              <strong>48MP Triple System</strong>
+              <span>Studio-Grade Optics</span>
             </div>
-            
+            <div class="info-divider"></div>
+            <div class="info-item">
+              <strong>2-Year Warranty</strong>
+              <span>Free Express Delivery</span>
+            </div>
+          </div>
         </div>
+
+        <!-- Hero Image -->
+        <div class="hero-image">
+          <div class="hero-box-img">
+            <img
+              src="https://i.pinimg.com/1200x/39/ba/99/39ba99dcdbd0443532c24371f16e9dbf.jpg"
+              alt="iPhone 18 Pro Max in Titanium Finish"
+            />
+          </div>
+        </div>
+      </section>
+
+      <h1 style="color: white">Flashall Product</h1>
+      <div class="container">
+        <!-- Product 1: Apple Watch Series 8 -->
+        <div class="card">
+          <div class="box-img">
+            <img
+              src="https://i.pinimg.com/736x/5a/2c/d2/5a2cd2024d5394c193890ab2acf7e8aa.jpg"
+              alt="Apple Watch Series 8"
+            />
+            <p class="FLASHALL">FLASHALL</p>
+          </div>
+          <div class="card-body">
+            <span class="brand"
+              >APPLE . WATCH <span class="rating">⭐ 4.9(987)</span></span
+            >
+            <p class="name">Apple Watch Series 8</p>
+            <div class="card-info">
+              <span class="price">$899 <del>$1100</del></span>
+            </div>
+            <span class="detail">Smartwatch with Crash Detection & ECG</span>
+            <div class="card-action">
+              <button class="btn-view">View</button>
+              <button class="btn-add">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2: iPhone 18 Pro Max -->
+        <div class="card">
+          <div class="box-img">
+            <img
+              src="https://i.pinimg.com/1200x/39/ba/99/39ba99dcdbd0443532c24371f16e9dbf.jpg"
+              alt="iPhone 18 Pro Max"
+            />
+            <p class="FLASHALL">FLASHALL</p>
+          </div>
+          <div class="card-body">
+            <span class="brand"
+              >APPLE . IPHONE <span class="rating">⭐ 5.0(1.4k)</span></span
+            >
+            <p class="name">iPhone 18 Pro Max</p>
+            <div class="card-info">
+              <span class="price">$1,199 <del>$1,299</del></span>
+            </div>
+            <span class="detail">256GB Titanium • A20 Pro Chip</span>
+            <div class="card-action">
+              <button class="btn-view">View</button>
+              <button class="btn-add">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3: MacBook Pro 16" -->
+        <div class="card">
+          <div class="box-img">
+            <img
+              src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80"
+              alt="MacBook Pro 16 M4 Max"
+            />
+            <p class="FLASHALL">FLASHALL</p>
+          </div>
+          <div class="card-body">
+            <span class="brand"
+              >APPLE . MACBOOK <span class="rating">⭐ 4.9(842)</span></span
+            >
+            <p class="name">MacBook Pro 16" M4 Max</p>
+            <div class="card-info">
+              <span class="price">$2,399 <del>$2,699</del></span>
+            </div>
+            <span class="detail">36GB RAM • 1TB SSD • Liquid Retina XDR</span>
+            <div class="card-action">
+              <button class="btn-view">View</button>
+              <button class="btn-add">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4: AirPods Pro (2nd Gen) -->
+        <div class="card">
+          <div class="box-img">
+            <img
+              src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=800&q=80"
+              alt="AirPods Pro 2nd Generation"
+            />
+            <p class="FLASHALL">FLASHALL</p>
+          </div>
+          <div class="card-body">
+            <span class="brand"
+              >APPLE . AUDIO <span class="rating">⭐ 4.8(2.1k)</span></span
+            >
+            <p class="name">AirPods Pro (USB-C)</p>
+            <div class="card-info">
+              <span class="price">$199 <del>$249</del></span>
+            </div>
+            <span class="detail"
+              >Active Noise Cancellation & Spatial Audio</span
+            >
+            <div class="card-action">
+              <button class="btn-view">View</button>
+              <button class="btn-add">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5: iPad Pro 13" M4 -->
+        <div class="card">
+          <div class="box-img">
+            <img
+              src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=800&q=80"
+              alt="iPad Pro 13 M4"
+            />
+            <p class="FLASHALL">FLASHALL</p>
+          </div>
+          <div class="card-body">
+            <span class="brand"
+              >APPLE . IPAD <span class="rating">⭐ 4.9(650)</span></span
+            >
+            <p class="name">iPad Pro 13" Ultra Retina</p>
+            <div class="card-info">
+              <span class="price">$1,149 <del>$1,299</del></span>
+            </div>
+            <span class="detail">M4 Chip • Ultra-Thin OLED • Wi-Fi 6E</span>
+            <div class="card-action">
+              <button class="btn-view">View</button>
+              <button class="btn-add">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6: AirPods Max -->
+        <div class="card">
+          <div class="box-img">
+            <img
+              src="https://images.unsplash.com/photo-1613040809024-b4ef7ba99bc3?auto=format&fit=crop&w=800&q=80"
+              alt="AirPods Max Over-Ear Headphones"
+            />
+            <p class="FLASHALL">FLASHALL</p>
+          </div>
+          <div class="card-body">
+            <span class="brand"
+              >APPLE . AUDIO <span class="rating">⭐ 4.7(530)</span></span
+            >
+            <p class="name">AirPods Max Midnight</p>
+            <div class="card-info">
+              <span class="price">$479 <del>$549</del></span>
+            </div>
+            <span class="detail">High-Fidelity Over-Ear Wireless Audio</span>
+            <div class="card-action">
+              <button class="btn-view">View</button>
+              <button class="btn-add">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 7: Apple Watch Ultra 2 -->
+        <div class="card">
+          <div class="box-img">
+            <img
+              src="https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?auto=format&fit=crop&w=800&q=80"
+              alt="Apple Watch Ultra 2"
+            />
+            <p class="FLASHALL">FLASHALL</p>
+          </div>
+          <div class="card-body">
+            <span class="brand"
+              >APPLE . WATCH <span class="rating">⭐ 4.9(715)</span></span
+            >
+            <p class="name">Apple Watch Ultra 2</p>
+            <div class="card-info">
+              <span class="price">$729 <del>$799</del></span>
+            </div>
+            <span class="detail">49mm Rugged Titanium • 36-Hr Battery</span>
+            <div class="card-action">
+              <button class="btn-view">View</button>
+              <button class="btn-add">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 8: Apple Vision Pro -->
+        <div class="card">
+          <div class="box-img">
+            <img
+              src="https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?auto=format&fit=crop&w=800&q=80"
+              alt="Apple Vision Pro"
+            />
+            <p class="FLASHALL">FLASHALL</p>
+          </div>
+          <div class="card-body">
+            <span class="brand"
+              >APPLE . VISION <span class="rating">⭐ 4.8(310)</span></span
+            >
+            <p class="name">Apple Vision Pro 512GB</p>
+            <div class="card-info">
+              <span class="price">$3,299 <del>$3,499</del></span>
+            </div>
+            <span class="detail">Spatial Computing • Dual 4K Micro-OLED</span>
+            <div class="card-action">
+              <button class="btn-view">View</button>
+              <button class="btn-add">Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <h1 style="color: aliceblue">New Arrived</h1>
+      <div class="container">
+        <!-- Product 1: iPhone 18 Pro - 552GB -->
+        <div class="card">
+          <div class="box-img">
+            <img
+              src="https://i.pinimg.com/736x/c9/1a/15/c91a158ce1464b29a582dcadf1ae90c1.jpg"
+              alt="iPhone 18 Pro 552GB"
+            />
+            <p class="FLASHALL">NEW ARRIVED</p>
+          </div>
+          <div class="card-body">
+            <span class="brand"
+              >APPLE . IPHONE <span class="rating">⭐ 4.9(120)</span></span
+            >
+            <p class="name">iPhone 18 Pro (552GB)</p>
+            <div class="card-info">
+              <span class="price">$1,199 <del>$1,299</del></span>
+            </div>
+            <span class="detail"
+              >A20 Pro Chip, 6.3" ProMotion & 552GB Storage</span
+            >
+            <div class="card-action">
+              <button class="btn-view">View</button>
+              <button class="btn-add">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2: iPhone 18 Pro Max - 552GB -->
+        <div class="card">
+          <div class="box-img">
+            <img
+              src="https://i.pinimg.com/736x/f0/dd/b4/f0ddb4665f01cff914597579e20e14ba.jpg"
+              alt="iPhone 18 Pro Max 552GB"
+            />
+            <p class="FLASHALL">NEW ARRIVED</p>
+          </div>
+          <div class="card-body">
+            <span class="brand"
+              >APPLE . IPHONE <span class="rating">⭐ 5.0(245)</span></span
+            >
+            <p class="name">iPhone 18 Pro Max (552GB)</p>
+            <div class="card-info">
+              <span class="price">$1,399 <del>$1,499</del></span>
+            </div>
+            <span class="detail"
+              >6.9" Super Retina XDR, Pro Camera & 552GB</span
+            >
+            <div class="card-action">
+              <button class="btn-view">View</button>
+              <button class="btn-add">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3: iPhone 18 Pro - 1TB -->
+        <div class="card">
+          <div class="box-img">
+            <img
+              src="https://i.pinimg.com/736x/51/13/3f/51133fa0f2ffb8881f5b2f3abda00613.jpg"
+              alt="iPhone 18 Pro 1TB"
+            />
+            <p class="FLASHALL">NEW ARRIVED</p>
+          </div>
+          <div class="card-body">
+            <span class="brand"
+              >APPLE . IPHONE <span class="rating">⭐ 4.9(310)</span></span
+            >
+            <p class="name">iPhone 18 Pro (1TB)</p>
+            <div class="card-info">
+              <span class="price">$1,499 <del>$1,599</del></span>
+            </div>
+            <span class="detail"
+              >Titanium Design, Apple Intelligence & 1TB</span
+            >
+            <div class="card-action">
+              <button class="btn-view">View</button>
+              <button class="btn-add">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4: iPhone 18 Pro Max - 2TB -->
+        <div class="card">
+          <div class="box-img">
+            <img
+              src="https://i.pinimg.com/736x/f0/dd/b4/f0ddb4665f01cff914597579e20e14ba.jpg"
+              alt="iPhone 18 Pro Max 2TB"
+            />
+            <p class="FLASHALL">NEW ARRIVED</p>
+          </div>
+          <div class="card-body">
+            <span class="brand"
+              >APPLE . IPHONE <span class="rating">⭐ 5.0(512)</span></span
+            >
+            <p class="name">iPhone 18 Pro Max (2TB)</p>
+            <div class="card-info">
+              <span class="price">$1,799 <del>$1,999</del></span>
+            </div>
+            <span class="detail"
+              >Ultimate Pro Video, Max Battery & 2TB Storage</span
+            >
+            <div class="card-action">
+              <button class="btn-view">View</button>
+              <button class="btn-add">Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- feature of ecommerce -->
+      <h1 style="color: aliceblue">Feature of Ecommerce</h1>
+      <div class="feature-banner">
+        <img
+          src="https://i.pinimg.com/1200x/a2/cd/7c/a2cd7c4334b749993b1771d6039606cf.jpg"
+          alt=""
+        />
+      </div>
+      <div class="feature">
+        <!-- Feature 1 -->
+        <div class="feature-card">
+          <div class="feature-title">
+            <p>100% Genuine & Factory Sealed</p>
+          </div>
+          <div class="feture-description">
+            <p>
+              Every iPhone, MacBook, iPad, and Apple Watch is brand-new,
+              factory-sealed, and eligible for instant serial number
+              verification on Apple’s official website.
+            </p>
+            <span class="Key-Guarantees">
+              <span>Key Guarantees:</span>
+              <ol>
+                <li>Unopened original retail packaging</li>
+                <li>Official 1-Year Apple Hardware Warranty</li>
+                <li>Optional AppleCare+ coverage available at checkout</li>
+              </ol>
+            </span>
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card">
+          <div class="feature-title">
+            <p>Same-Day Insured Express Delivery</p>
+          </div>
+          <div class="feture-description">
+            <p>
+              Get your new tech in hours, not days. All orders are dispatched
+              via insured priority courier with real-time tracking and signature
+              confirmation.
+            </p>
+            <span class="Key-Guarantees">
+              <span>Key Guarantees:</span>
+              <ol>
+                <li>Free express shipping on orders over $100</li>
+                <li>Tamper-proof protective packaging</li>
+                <li>14-day hassle-free return and exchange policy</li>
+              </ol>
+            </span>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card">
+          <div class="feature-title">
+            <p>Flexible Payments & Instant Trade-In</p>
+          </div>
+          <div class="feture-description">
+            <p>
+              Upgrade to the latest flagship effortlessly with zero-interest
+              monthly installments or instant credit when you trade in your
+              current device.
+            </p>
+            <span class="Key-Guarantees">
+              <span>Key Guarantees:</span>
+              <ol>
+                <li>0% APR for 6 or 12 monthly payments</li>
+                <li>Instant trade-in value deduction at checkout</li>
+                <li>Free data transfer and device setup assistance</li>
+              </ol>
+            </span>
+          </div>
+        </div>
+        <!-- Feature 4 -->
+        <div class="feature-card">
+          <div class="feature-title">
+            <p>24/7 Certified Specialist Support</p>
+          </div>
+          <div class="feture-description">
+            <p>
+              From choosing the right storage capacity to setting up your new
+              device, our trained Apple product specialists are ready to help
+              anytime.
+            </p>
+            <span class="Key-Guarantees">
+              <span>Key Guarantees:</span>
+              <ol>
+                <li>Live pre-purchase model & spec advice</li>
+                <li>Free iCloud & data migration guidance</li>
+                <li>Priority warranty claim assistance</li>
+              </ol>
+            </span>
+          </div>
+        </div>
+      </div>
     </div>
-    
-</body>
+  </body>
 </html>
