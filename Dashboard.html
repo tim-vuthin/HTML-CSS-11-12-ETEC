@@ -14,14 +14,14 @@
     
 <!-- dashbord -->
 
-     <div class="container-fluid p-0 bg-light bg-opacity-25">
+     <div class="container-fluid p-0 bg-light bg-opacity-25 ">
          <!-- row -->
           <div class="row g-0 ">
             <div class="col col-2 pe-4">
                 <div class="p-3 card bg-dark" style="height: 100vh;"></div>
             </div>
             <div class="col col-10">
-                <div class="p-2 card border-0" style="height: 100vh;">
+                <div class="p-2 border-0 overflow-auto position-relative" style="height: 100vh;">
                     <!-- topbar -->
                      <div class="p-2 px-5 card border-0 bg-light shadow-lg border rounded-5 z-3 top-0 fixed">
                         <div class="d-flex justify-content-between">
@@ -34,85 +34,375 @@
                         </div>
                      </div>
                      <!-- title -->
-                      <span class="mt-3 text-body fw-medium fs-3">Welcom back Vuthin to admin dashbord.👋</span><br>
+                      <div class="card-title">
+                        <div class="d-flex mt-4 justify-content-between align-items-center">
+                            <span class="mt-3 text-body fw-medium fs-3">Welcom back Vuthin to admin dashbord.👋</span>
+                            <div class="d-flex gap-2 card-action align-items-center">
+                                <button class="btn border border-1 border-danger shadow-lg">Customize View</button>
+                                <button class="btn border border-1 border-danger shadow-lg">Export</button>
+                                <button class="btn-danger btn btn-outline-primary shadow-lg text-light border-0 fw-medium">+ Add New Product</button>
+                            </div>
+                        </div>
+                      </div>
                       <span>Please manage, check , update, remove and controll in this dashbord admin.</span>
                       <!-- list deatail dashbord -->
-                       <div class="row g-3">
+                      <div class="row g-3 mt-3">
                         <div class="col col-3">
-                            <div class="p-3 card shadow-lg border border-primary rounded-3 border-2 ">
-                                <div class="d-flex gap-1">
-                            
-                                    <button class="btn bg-info bg-opacity-25 rounded-circle"><i class="text-primary fs-1 bi bi-box-seam-fill"></i></button>
+                            <div class="p-4 card border border-2 rounded-4 border-primary shadow-lg shadow">
+                                <div class="d-flex gap-2 ">
+                                    <button class=" btn bg-info bg-opacity-25 rounded-circle "><i class="text-primary fs-1 bi bi-box-seam-fill"></i></button>
                                     <div class="card-text">
-                                        <span class="fw-bold fst-italic font-monospace fs-4 fst">Total Products</span><br>
-                                        <span class="fw-bolder fs-3 text-primary">1997K +</span>
+                                        <span class="fw-bold fst-italic fs-5">Total Products</span><br>
+                                        <span class="fw-bolder fs-2 text-primary">190k + </span>
                                     </div>
+                                   
+
                                 </div>
-                                <div class="mt-4 card-text">
-                                    <div class="d-flex justify-content-between">
-                                        <span class="px-2 fw-medium">20% Instock</span>
-                                        <span class="p-1 px-2 text-light bg-primary rounded-5 shadow-sm">+ 50 products</span>
+                                 <div class="d-flex mt-3 justify-content-between align-items-center">
+                                        <span class="fw-medium text-primary">Instock 52%</span>
+                                        <span class="px-1 fw-medium text-light bg-success font-monospace rounded-5">+50 New</span>
                                     </div>
-                                </div>
                             </div>
                         </div>
                         <div class="col col-3">
-                            <div class="p-3 card shadow-lg border border-danger rounded-3 border-2 ">
-                                <div class="d-flex gap-1">
-                                    <h1>Hello world</h1>
-                            
-                                    <button class="btn bg-info bg-opacity-25 rounded-circle"><i class="text-primary fs-1 bi bi-people-fill"></i></button>
+                            <div class="p-4 card border border-2 rounded-4 border-danger shadow-lg ">
+                                <div class="d-flex gap-2 ">
+                                    <button class=" btn bg-info bg-opacity-25 rounded-circle "><i class="text-danger fs-1 bi bi-cart-check-fill"></i></button>
                                     <div class="card-text">
-                                        <span class="fw-bold fst-italic font-monospace fs-4 fst">Total Costumer</span><br>
-                                        <span class="fw-bolder fs-3 text-danger">103K+ <i class="bi bi-person-fill"></i> </span>
+                                        <span class="fw-bold fst-italic fs-5">Total Order</span><br>
+                                        <span class="fw-bolder fs-2 text-primary">12K +</span>
                                     </div>
+                                   
+
                                 </div>
-                                <div class="mt-4 card-text">
-                                    <div class="d-flex justify-content-between">
-                                        <span class="px-2 fw-medium text-success">60% Active</span>
-                                        <span class="p-1 px-2 text-light bg-success rounded-5 shadow-sm">Rating 98%</span>
+                                 <div class="d-flex mt-3 justify-content-between align-items-center">
+                                        <span class="fw-medium text-primary">In Order 20%</span>
+                                        <span class="px-1 fw-medium text-light bg-success font-monospace rounded-5"> 4.5 <i class="bi bi-star-fill "></i> </span>
                                     </div>
-                                </div>
                             </div>
                         </div>
                         <div class="col col-3">
-                            <div class="p-3 card shadow-lg border border-warning rounded-3 border-2 ">
-                                <div class="d-flex gap-1">
-                            
-                                    <button class="btn bg-info bg-opacity-25 rounded-circle"><i class="text-primary fs-1 bi bi-box-seam-fill"></i></button>
+                            <div class="p-4 card border border-2 rounded-4 border-success shadow-lg">
+                                <div class="d-flex gap-2 ">
+                                    <button class=" btn bg-info bg-opacity-25 rounded-circle "><i class="text-success fs-1 bi bi-people-fill"></i></button>
                                     <div class="card-text">
-                                        <span class="fw-bold fst-italic font-monospace fs-4 fst">Total Products</span><br>
-                                        <span class="fw-bolder fs-3">1997</span>
+                                        <span class="fw-bold fst-italic fs-5">Total Costumer</span><br>
+                                        <span class="fw-bolder fs-2 text-primary">290k + </span>
                                     </div>
+                                   
+
                                 </div>
-                                <div class="mt-4 card-text">
-                                    <div class="d-flex justify-content-between">
-                                        <span class="px-2 fw-medium">20% Instock</span>
-                                        <span class="p-1 px-2 text-light bg-primary rounded-5 shadow-sm">+ 50 products</span>
+                                 <div class="d-flex mt-3 justify-content-between align-items-center">
+                                        <span class="fw-medium text-primary">Active 32%</span>
+                                        <span class="px-1 fw-medium text-light bg-success font-monospace rounded-5">+50 New</span>
                                     </div>
-                                </div>
                             </div>
                         </div>
                         <div class="col col-3">
-                            <div class="p-3 card shadow-lg border border-info rounded-3 border-2 ">
-                                <div class="d-flex gap-1">
-                            
-                                    <button class="btn bg-info bg-opacity-25 rounded-circle"><i class="text-primary fs-1 bi bi-box-seam-fill"></i></button>
+                            <div class="p-4 card border border-2 rounded-4 border-info shadow-lg">
+                                <div class="d-flex gap-2 ">
+                                    <button class=" btn bg-info bg-opacity-25 rounded-circle "><i class="text-primary-emphasis fs-1 bi bi-tags-fill"></i></button>
                                     <div class="card-text">
-                                        <span class="fw-bold fst-italic font-monospace fs-4 fst">Total Products</span><br>
-                                        <span class="fw-bolder fs-3">1997</span>
+                                        <span class="fw-bold fst-italic fs-5">Total Brands</span><br>
+                                        <span class="fw-bolder fs-2 text-primary">120</span>
                                     </div>
+                                   
+
                                 </div>
-                                <div class="mt-4 card-text">
-                                    <div class="d-flex justify-content-between">
-                                        <span class="px-2 fw-medium">20% Instock</span>
-                                        <span class="p-1 px-2 text-light bg-primary rounded-5 shadow-sm">+ 50 products</span>
+                                 <div class="d-flex mt-3 justify-content-between align-items-center">
+                                        <span class="fw-medium text-success">Active</span>
+                                        <span class="px-1 fw-medium text-light bg-success font-monospace rounded-5">+50 New Arrive</span>
                                     </div>
-                                </div>
                             </div>
                         </div>
+
+
+
+                       
                         
-                       </div>
+
+                    </div>
+
+                    <!-- list data -->
+                     <span class="mt-3 text-body fw-bold fst-italic fs-4">List Product Data</span>
+                     <div class="d-flex justify-content-between align-items-center">
+
+                        <div class="d-flex gap-3">
+                            <button class="btn btn-danger text-light fw-medium border shadow-sm rounded-5">All Product (1943)</button>
+                            <button class="btn bg-dark fw-medium border shadow-sm rounded-5 text-light bg-opacity-75">In Stock (1800)</button>
+                            <button class="btn bg-dark fw-medium border shadow-sm rounded-5 text-light bg-opacity-75">Out of Stock (143)</button>
+                            <button class="btn bg-dark fw-medium border shadow-sm rounded-5 text-light bg-opacity-75">All Brand (160)</button>
+                            <button class="btn bg-dark fw-medium border shadow-sm rounded-5 text-light bg-opacity-75">In Order (594)</button>
+                        </div>
+                        <div class="d-flex gap-3">
+                            <button class="btn border shadow-lg fw-medium"> <i class=" bi bi-table"></i> Total View </button>
+                            <button class="btn border shadow-lg fw-medium"> <i class=" bi bi-arrow-down-up"></i> Sort </button>
+                            <button class="btn border shadow-lg fw-medium"> <i class=" bi bi-filter-circle"></i> Filter </button>
+                        </div>
+
+                     </div>
+                    <div class="mt-3 table-responsive">
+    <table class="table table-bordered table-hover align-middle">
+        <thead>
+            <tr class="table-active fw-medium text-center">
+                <th>ID</th>
+                <th>Image</th>
+                <th>Product</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Stock</th>
+                <th>Status</th>
+                <th>Rating</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr class="text-center">
+                <td>1</td>
+                <td><img src="https://i.pinimg.com/1200x/18/30/7d/18307dfde0f655618d822607bda8c931.jpg" width="50" class="rounded"></td>
+                <td>MacBook Pro M3</td>
+                <td>Electronics</td>
+                <td>$1,999.00</td>
+                <td>15</td>
+                <td><span class="badge bg-success">Available</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.9</td>
+                <td>
+                    <button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button>
+                    <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button>
+                </td>
+            </tr>
+
+            <tr class="text-center">
+                <td>2</td>
+                <td><img src="https://i.pinimg.com/736x/1a/76/26/1a7626d44c15f3c572ed6399e27ead0d.jpg" width="50" class="rounded"></td>
+                <td>iPhone 15 Pro</td>
+                <td>Electronics</td>
+                <td>$999.00</td>
+                <td>25</td>
+                <td><span class="badge bg-success">Available</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.8</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+
+            <tr class="text-center">
+                <td>3</td>
+                <td><img src="https://i.pinimg.com/736x/d1/88/c9/d188c9a18f0b55512b28f3eedc006886.jpg" width="50" class="rounded"></td>
+                <td>Sony WH-1000XM5</td>
+                <td>Accessories</td>
+                <td>$349.00</td>
+                <td>0</td>
+                <td><span class="badge bg-danger">Out of Stock</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.7</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+
+            <tr class="text-center">
+                <td>4</td>
+                <td><img src="https://i.pinimg.com/1200x/d3/12/a0/d312a052714753d4f7d9a3d06eba946b.jpg" width="50" class="rounded"></td>
+                <td>Apple Watch Series 9</td>
+                <td>Accessories</td>
+                <td>$399.00</td>
+                <td>12</td>
+                <td><span class="badge bg-success">Available</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.6</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+
+            <tr class="text-center">
+                <td>5</td>
+                <td><img src="https://i.pinimg.com/1200x/26/d9/c4/26d9c45183a2768dd1b7c3839f51bbf3.jpg" width="50" class="rounded"></td>
+                <td>Canon EOS R6</td>
+                <td>Photography</td>
+                <td>$2,499.00</td>
+                <td>8</td>
+                <td><span class="badge bg-success">Available</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.9</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+
+            <tr class="text-center">
+                <td>6</td>
+                <td><img src="https://placehold.co/60x60" width="50" class="rounded"></td>
+                <td>Logitech MX Keys</td>
+                <td>Accessories</td>
+                <td>$119.00</td>
+                <td>30</td>
+                <td><span class="badge bg-success">Available</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.5</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+
+            <tr class="text-center">
+                <td>7</td>
+                <td><img src="https://placehold.co/60x60" width="50" class="rounded"></td>
+                <td>Logitech MX Master 3S</td>
+                <td>Accessories</td>
+                <td>$99.00</td>
+                <td>18</td>
+                <td><span class="badge bg-success">Available</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.8</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+
+            <tr class="text-center">
+                <td>8</td>
+                <td><img src="https://placehold.co/60x60" width="50" class="rounded"></td>
+                <td>Samsung Odyssey G7</td>
+                <td>Electronics</td>
+                <td>$599.00</td>
+                <td>5</td>
+                <td><span class="badge bg-warning text-dark">Low Stock</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.7</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+
+            <tr class="text-center">
+                <td>9</td>
+                <td><img src="https://placehold.co/60x60" width="50" class="rounded"></td>
+                <td>iPad Air M2</td>
+                <td>Electronics</td>
+                <td>$699.00</td>
+                <td>20</td>
+                <td><span class="badge bg-success">Available</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.8</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+
+            <tr class="text-center">
+                <td>10</td>
+                <td><img src="https://placehold.co/60x60" width="50" class="rounded"></td>
+                <td>JBL Charge 5</td>
+                <td>Audio</td>
+                <td>$179.00</td>
+                <td>0</td>
+                <td><span class="badge bg-danger">Out of Stock</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.6</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+
+            <tr class="text-center">
+                <td>11</td>
+                <td><img src="https://placehold.co/60x60" width="50" class="rounded"></td>
+                <td>Sony Alpha A7 IV</td>
+                <td>Photography</td>
+                <td>$2,499.00</td>
+                <td>7</td>
+                <td><span class="badge bg-warning text-dark">Low Stock</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.9</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+
+            <tr class="text-center">
+                <td>12</td>
+                <td><img src="https://placehold.co/60x60" width="50" class="rounded"></td>
+                <td>Samsung Galaxy S24</td>
+                <td>Electronics</td>
+                <td>$899.00</td>
+                <td>22</td>
+                <td><span class="badge bg-success">Available</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.7</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+
+            <tr class="text-center">
+                <td>13</td>
+                <td><img src="https://placehold.co/60x60" width="50" class="rounded"></td>
+                <td>Nike Air Max 270</td>
+                <td>Fashion</td>
+                <td>$150.00</td>
+                <td>14</td>
+                <td><span class="badge bg-success">Available</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.5</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+
+            <tr class="text-center">
+                <td>14</td>
+                <td><img src="https://placehold.co/60x60" width="50" class="rounded"></td>
+                <td>Adidas Backpack</td>
+                <td>Fashion</td>
+                <td>$65.00</td>
+                <td>3</td>
+                <td><span class="badge bg-warning text-dark">Low Stock</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.3</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+
+            <tr class="text-center">
+                <td>15</td>
+                <td><img src="https://placehold.co/60x60" width="50" class="rounded"></td>
+                <td>Gaming Chair Pro</td>
+                <td>Furniture</td>
+                <td>$299.00</td>
+                <td>10</td>
+                <td><span class="badge bg-success">Available</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.6</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+
+            <tr class="text-center">
+                <td>16</td>
+                <td><img src="https://placehold.co/60x60" width="50" class="rounded"></td>
+                <td>Wooden Office Desk</td>
+                <td>Furniture</td>
+                <td>$199.00</td>
+                <td>0</td>
+                <td><span class="badge bg-danger">Out of Stock</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.4</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+
+            <tr class="text-center">
+                <td>17</td>
+                <td><img src="https://placehold.co/60x60" width="50" class="rounded"></td>
+                <td>Premium Arabica Coffee</td>
+                <td>Food & Beverage</td>
+                <td>$25.00</td>
+                <td>45</td>
+                <td><span class="badge bg-success">Available</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.9</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+
+            <tr class="text-center">
+                <td>18</td>
+                <td><img src="https://placehold.co/60x60" width="50" class="rounded"></td>
+                <td>Leather Travel Bag</td>
+                <td>Fashion</td>
+                <td>$129.00</td>
+                <td>6</td>
+                <td><span class="badge bg-warning text-dark">Low Stock</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.7</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+
+            <tr class="text-center">
+                <td>19</td>
+                <td><img src="https://placehold.co/60x60" width="50" class="rounded"></td>
+                <td>Casio G-Shock</td>
+                <td>Accessories</td>
+                <td>$120.00</td>
+                <td>16</td>
+                <td><span class="badge bg-success">Available</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.6</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+
+            <tr class="text-center">
+                <td>20</td>
+                <td><img src="https://placehold.co/60x60" width="50" class="rounded"></td>
+                <td>Google Pixel 9 Pro</td>
+                <td>Electronics</td>
+                <td>$999.00</td>
+                <td>9</td>
+                <td><span class="badge bg-success">Available</span></td>
+                <td><i class="text-warning bi bi-star-fill"></i> 4.8</td>
+                <td><button class="btn btn-sm btn-primary"><i class="bi bi-pencil"></i></button> <button class="btn btn-sm btn-danger"><i class="bi bi-trash"></i></button></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
                 </div>
           </div>
      </div>
